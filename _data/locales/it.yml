@@ -14,25 +14,25 @@ navigation:
   cv: "CV"
 
 about:
-  - "Sono un/una [il tuo ruolo], concentrato/a su [la tua area di competenza principale]."
-  - "Il mio lavoro spazia tra [ambito uno], [ambito due] e [ambito tre]. Mi interessano in particolare [gli argomenti che ti stanno a cuore]."
-  - "Qui trovi una selezione dei progetti e degli articoli su cui ho lavorato."
+  - "Sono un ingegnere software e data engineer senior, attivo nell'architettura software, nelle piattaforme dati e nella ricerca applicata."
+  - "Il mio lavoro spazia tra big data, ingegneria del software, intelligenza artificiale e sistemi pratici che trasformano dati complessi in prodotti affidabili."
+  - "Questo portfolio raccoglie progetti, casi di studio e approfondimenti tecnici."
 
 about_page:
   title: "Chi sono"
-  intro: "Un breve riassunto di cosa fai e a cosa tieni. Compare subito sotto il tuo nome nella pagina Chi sono."
+  intro: "Ingegnere software senior, data engineer e ricercatore con sede ad Aden, Yemen."
   sections:
     - title: "Percorso"
       paragraphs:
-        - "Sostituisci con un paragrafo sulla tua formazione, il tuo percorso professionale o come hai iniziato. Due o tre frasi bastano."
-        - "Questo secondo paragrafo può aggiungere dettagli: cosa hai studiato, dove hai lavorato, o cosa ha influenzato il tuo modo di lavorare."
+        - "Ho conseguito un MSc in Informatica con specializzazione in big data e sviluppo software che unisce solidi principi ingegneristici a sfide reali legate ai dati."
+        - "Il mio approccio si basa sulla comprensione del problema, sulla chiarezza progettuale e sulla realizzazione di soluzioni affidabili e manutenibili."
     - title: "Di cosa mi occupo"
       paragraphs:
-        - "Descrivi gli ambiti su cui ti concentri di solito: il tipo di problemi, tecnologie o domande di ricerca a cui dedichi più tempo."
-        - "Aggiungi un secondo paragrafo se vuoi approfondire un interesse o una specializzazione specifica."
+        - "Lavoro su sistemi backend, data engineering, analisi e intelligenza artificiale applicata."
+        - "Mi interessano in particolare architetture scalabili, ricerca utile e tecnologie che migliorano l'accesso a informazioni e servizi."
     - title: "Come lavoro"
       paragraphs:
-        - "Descrivi il tuo modo di lavorare o i tuoi valori: cosa ottimizzi, come prendi decisioni, o cosa dovrebbe aspettarsi chi collabora con te."
+        - "Privileggo risultati misurabili, progettazione semplice, decisioni consapevoli e comunicazione chiara."
 
 home:
   about_title: "Chi sono"

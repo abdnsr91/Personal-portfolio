@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#e8edf2"/>
+  <rect x="95" y="75" width="1010" height="525" rx="28" fill="#ffffff" stroke="#cbd5df" stroke-width="10"/>
+  <rect x="95" y="75" width="1010" height="70" rx="28" fill="#2b2b2b"/>
+  <circle cx="155" cy="110" r="10" fill="#e8edf2"/>
+  <circle cx="190" cy="110" r="10" fill="#cbd5df"/>
+  <rect x="155" y="195" width="300" height="18" rx="9" fill="#2b2b2b"/>
+  <rect x="155" y="235" width="760" height="12" rx="6" fill="#cbd5df"/>
+  <rect x="155" y="275" width="620" height="12" rx="6" fill="#cbd5df"/>
+  <rect x="155" y="355" width="220" height="140" rx="16" fill="#e8edf2"/>
+  <rect x="405" y="355" width="220" height="140" rx="16" fill="#dfe7ee"/>
+  <rect x="655" y="355" width="220" height="140" rx="16" fill="#edf1f4"/>
+  <text x="600" y="563" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#2b2b2b">PERSONAL PORTFOLIO</text>
+</svg>
