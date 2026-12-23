@@ -1,11 +1,14 @@
+```yaml
 locale: "en-US"
-title: "Abdullah Nasser"
-description: "Software Engineer and Researcher"
-url: "https://yourname.github.io"
-baseurl: ""
-repository: "yourname/yourname.github.io"
-timezone: "Europe/Rome"
-logo: "/images/profile.svg"
+title: "Abdullah Nasser Mohammed"
+description: "Senior Software Engineer, Data Engineer, and Researcher"
+
+url: "https://abdnsr91.github.io"
+baseurl: "/Personal-portfolio"
+repository: "abdnsr91/Personal-portfolio"
+timezone: "Asia/Aden"
+
+logo: "/Personal-portfolio/images/profile.svg"
 
 template:
   license_year: 2026
@@ -22,15 +25,15 @@ discussions:
   category_id: ""
 
 author:
-  name: "Your Name"
-  role: "Your Role"
-  education: "Your Second Role or Field of Study"
-  location: "Your City, Country"
+  name: "Abdullah Nasser Mohammed"
+  role: "Senior Software Engineer & Data Engineer"
+  education: "MSc Computer Science – Big Data"
+  location: "Aden, Yemen"
   email: ""
-  avatar: "/images/profile.svg"
+  avatar: "/Personal-portfolio/images/profile.svg"
   cv: ""
-  github: "https://github.com/yourname"
-  linkedin: "https://www.linkedin.com/in/yourname"
+  github: "https://github.com/abdnsr91"
+  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"
   scholar: ""
   orcid: ""
 
