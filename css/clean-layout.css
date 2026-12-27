@@ -181,6 +181,15 @@ hr {
 }
 
 /* Modern editorial layout */
+html[dir="rtl"] body {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .profile {
+  direction: rtl;
+}
+
 :root {
   --sans: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
   --surface: color-mix(in srgb, var(--bg) 96%, var(--fg) 4%);

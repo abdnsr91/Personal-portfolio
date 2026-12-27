@@ -44,9 +44,9 @@ languages:
     - code: en
       label: "EN"
       home_url: "/"
-    - code: it
-      label: "IT"
-      home_url: "/it/"
+    - code: ar
+      label: "AR"
+      home_url: "/ar/"
 
 appearance:
   accent_color: "#2563EB"

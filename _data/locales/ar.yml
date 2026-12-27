@@ -1,0 +1,116 @@
+navigation:
+  main:
+    - title: "الرئيسية"
+      url: "/ar/"
+    - title: "نبذة"
+      url: "/ar/about/"
+    - title: "المشاريع"
+      url: "/ar/work/"
+    - title: "الخبرة"
+      url: "/ar/experience/"
+    - title: "التعليم"
+      url: "/ar/education/"
+    - title: "الشهادات"
+      url: "/ar/certifications/"
+    - title: "الأرشيف"
+      url: "/ar/archive/"
+  contact: "تواصل"
+  cv: "السيرة الذاتية"
+
+about:
+  - "أنا مهندس برمجيات وبيانات كبير أعمل في مجالات هندسة البرمجيات ومنصات البيانات والبحث التطبيقي."
+  - "تتضمن خبرتي البيانات الضخمة وهندسة البرمجيات والذكاء الاصطناعي والأنظمة العملية التي تحول المعلومات المعقدة إلى منتجات موثوقة."
+  - "يجمع هذا الموقع مشاريعا ودراسات حالة وكتابات تقنية مختارة."
+
+about_page:
+  title: "نبذة عني"
+  intro: "مهندس برمجيات وبيانات وباحث مقيم في عدن، اليمن."
+  sections:
+    - title: "الخلفية"
+      paragraphs:
+        - "حصلت على درجة الماجستير في علوم الحاسوب بتخصص البيانات الضخمة."
+        - "يعتمد عملي على فهم المشكلة وتصميم حلول واضحة وموثوقة وقابلة للصيانة."
+    - title: "مجالات عملي"
+      paragraphs:
+        - "أعمل في الأنظمة الخلفية وهندسة البيانات والتحليلات والذكاء الاصطناعي التطبيقي."
+        - "اهتم بشكل خاص بالهندسة القابلة للتوسع والبحث المفيد والتقنية التي تسهّل الوصول إلى المعلومات والخدمات."
+    - title: "طريقة عملي"
+      paragraphs:
+        - "أفضل النتائج القابلة للقياس والتصميم البسيط والمقايضات المدروسة والتواصل الواضح."
+
+home:
+  about_title: "نبذة"
+  recent_title: "أحدث الأعمال والكتابات"
+  recent_intro: "أحدث المشاريع والمقالات المنشورة."
+  archive_link: "عرض الأرشيف ←"
+  archive_url: "/ar/archive/"
+
+work:
+  title: "المشاريع"
+  intro: "مختارات من الأعمال الأكاديمية والمهنية."
+  count_label: "المشاريع"
+  default_role_label: "الدور"
+  code_label: "الكود ↗"
+  demo_label: "عرض مباشر ↗"
+  paper_label: "الورقة البحثية ↗"
+  project_label: "مشروع"
+  empty: "لا توجد مشاريع منشورة بعد."
+
+writing:
+  title: "الكتابات"
+  intro: "ملاحظات حول الذكاء الاصطناعي وهندسة البرمجيات."
+  count_label: "المقالات"
+  default_category: "ملاحظات"
+  read_suffix: "دقيقة"
+
+archive:
+  title: "الأرشيف"
+  intro: "جميع المحتويات المنشورة في مكان واحد يسهل تصفحه."
+  empty: "لا يوجد محتوى منشور بعد."
+  article_label: "مقال"
+  entries_label: "المحتويات"
+  search_label: "بحث"
+  search_placeholder: "ابحث بالعنوان أو النوع أو الموضوع أو التقنية..."
+  type_label: "نوع المحتوى"
+  tag_label: "الوسوم"
+  all_label: "الكل"
+  all_tags_label: "جميع الوسوم"
+  clear_label: "مسح عوامل التصفية"
+  no_match: "لا يوجد محتوى مطابق لعوامل التصفية المحددة."
+  open_label: "فتح"
+  active_prefix: "نشط:"
+  active_all: "جميع المحتويات"
+
+search:
+  title: "البحث"
+  intro: "ابحث في المشاريع والمقالات."
+  topics_title: "تصفح حسب الموضوع"
+
+content:
+  case_study_label: "دراسة حالة"
+  writing_label: "الكتابات"
+  read_aria_prefix: "اقرأ"
+
+accessibility:
+  profile_photo_suffix: "الصورة الشخصية"
+  project_preview_suffix: "معاينة المشروع"
+  menu_open: "فتح القائمة"
+  menu_close: "إغلاق القائمة"
+  main_navigation: "التنقل الرئيسي"
+  theme_toggle: "تبديل المظهر الفاتح والداكن"
+  background_toggle: "تغيير نمط الخلفية"
+  font_toggle: "تبديل الخط المكتوب بخط اليد"
+  language_switch_prefix: "عرض باللغة"
+
+footer:
+  github: "GitHub"
+  linkedin: "LinkedIn"
+  scholar: "Google Scholar"
+  orcid: "ORCID"
+  copyright_symbol: "©"
+
+errors:
+  not_found_code: "خطأ 404"
+  not_found_title: "الصفحة غير موجودة."
+  not_found_text: "ربما تم نقل المحتوى أو حذفه."
+  home_link: "← العودة إلى الرئيسية"
