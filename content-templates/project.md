@@ -9,6 +9,7 @@ date: 2026-01-15
 year: 2026
 image: "/images/project-image.png"
 role: "Your role"
+section: "software" # Match an id in project_sections in _config.yml
 technologies: [Technology 1, Technology 2]
 code: ""
 demo: ""

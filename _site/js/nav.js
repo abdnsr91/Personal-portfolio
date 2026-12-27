@@ -24,3 +24,23 @@
     link.addEventListener('click', closeMenu);
   });
 })();
+
+(function () {
+  var buttons = document.querySelectorAll('.project-filter-button');
+  var panels = document.querySelectorAll('[data-project-section-panel]');
+  if (!buttons.length || !panels.length) return;
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var section = button.dataset.projectSection;
+
+      buttons.forEach(function (item) {
+        item.classList.toggle('is-active', item === button);
+      });
+
+      panels.forEach(function (panel) {
+        panel.hidden = section !== 'all' && panel.dataset.projectSectionPanel !== section;
+      });
+    });
+  });
+})();

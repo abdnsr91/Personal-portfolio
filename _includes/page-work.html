@@ -3,5 +3,46 @@
 {% assign projects = site.pages | where: 'lang', current_lang | where: 'type', 'project' | sort: 'date' | reverse %}
 <div class="page-heading"><div><h1 class="page-title">{{ t.work.title }}</h1><p class="page-intro">{{ t.work.intro }}</p></div><p class="page-count">{{ projects | size }} {{ t.work.count_label }}</p></div>
 {% if projects.size > 0 %}
-<div class="item-list">{% for project in projects %}{% include work-entry.html item=project %}{% endfor %}</div>
+<nav class="project-filter" aria-label="{{ t.work.title }}">
+  <button type="button" class="project-filter-button is-active" data-project-section="all">
+    {% if current_lang == 'ar' %}جميع المشاريع{% else %}All projects{% endif %}
+  </button>
+  {% for section in site.project_sections %}
+    {% assign section_projects = projects | where: 'section', section.id %}
+    {% if section_projects.size > 0 %}
+      <button type="button" class="project-filter-button" data-project-section="{{ section.id }}">
+        {% if current_lang == 'ar' %}{{ section.title.ar }}{% else %}{{ section.title.en }}{% endif %}
+        <span>{{ section_projects | size }}</span>
+      </button>
+    {% endif %}
+  {% endfor %}
+</nav>
+
+{% for section in site.project_sections %}
+  {% assign section_projects = projects | where: 'section', section.id %}
+  {% if section_projects.size > 0 %}
+  <section class="project-section" data-project-section-panel="{{ section.id }}">
+    <div class="project-section-heading">
+      <h2>{% if current_lang == 'ar' %}{{ section.title.ar }}{% else %}{{ section.title.en }}{% endif %}</h2>
+      <span>{{ section_projects | size }}</span>
+    </div>
+    <div class="item-list">
+      {% for project in section_projects %}{% include work-entry.html item=project %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+{% endfor %}
+
+{% assign unsectioned = projects | where_exp: 'project', 'project.section == nil' %}
+{% if unsectioned.size > 0 %}
+  <section class="project-section" data-project-section-panel="other">
+    <div class="project-section-heading">
+      <h2>{% if current_lang == 'ar' %}مشاريع أخرى{% else %}Other Projects{% endif %}</h2>
+      <span>{{ unsectioned | size }}</span>
+    </div>
+    <div class="item-list">
+      {% for project in unsectioned %}{% include work-entry.html item=project %}{% endfor %}
+    </div>
+  </section>
+{% endif %}
 {% else %}<p>{{ t.work.empty }}</p>{% endif %}

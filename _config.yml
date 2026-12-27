@@ -55,6 +55,24 @@ appearance:
   theme_mode: "light"
   font_style: "default"
 
+project_sections:
+  - id: "software"
+    title:
+      en: "Software Engineering"
+      ar: "هندسة البرمجيات"
+  - id: "data"
+    title:
+      en: "Data & Analytics"
+      ar: "البيانات والتحليلات"
+  - id: "research"
+    title:
+      en: "Research"
+      ar: "البحث العلمي"
+  - id: "banking"
+    title:
+      en: "Banking Systems"
+      ar: "الأنظمة المصرفية"
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

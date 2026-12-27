@@ -14,6 +14,7 @@ cover_alt: "Website dashboard mockup for the personal portfolio"
 thumbnail_alt: "Personal portfolio project preview"
 label: "PROJECT"
 role: "Design and Development"
+section: "software"
 technologies: [Jekyll, GitHub Pages, JavaScript, Pagefind]
 code: "https://github.com/abdnsr91/Personal-portfolio"
 demo: ""

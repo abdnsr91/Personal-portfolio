@@ -13,3 +13,22 @@ This is the only folder you need for projects and articles.
 - Fill in the fields between `---` and write the full content below them.
 
 The `date` field controls the order everywhere, including the mixed home feed.
+
+## Project sections
+
+Project sections are managed in `_config.yml` under `project_sections`. Add or edit
+entries with an `id` and English/Arabic titles:
+
+```yaml
+project_sections:
+  - id: "software"
+    title:
+      en: "Software Engineering"
+      ar: "هندسة البرمجيات"
+```
+
+Then set the matching `section` field in each project file, for example:
+
+```yaml
+section: "software"
+```
