@@ -18,22 +18,29 @@ navigation:
   cv: "CV"
 
 about:
-  - "I'm a senior software and data engineer working across software architecture, data platforms, and applied research."
-  - "My experience spans big data, software engineering, artificial intelligence, and practical systems that turn complex information into reliable products."
-  - "This portfolio brings together selected projects, case studies, and technical writing."
+  - "I'm a professional IT engineer and Computer Science graduate specializing in big data, with experience in full-stack development, object-oriented programming, and data analytics."
+  - "I am currently a Data Consultant, working with SAS products and solutions for data migration, event stream processing, and real-time decision management."
+  - "I also develop banking and enterprise systems, design on-demand reports, manage information systems, and teach laboratory and alternative lecture courses at the University of Aden."
+  - "My formal education includes an MSc in Computer Science with a Big Data Concentration from Arizona State University, with a 3.83 GPA, and a BSc in Information Technology from the University of Aden."
 
 about_page:
   title: "About me"
-  intro: "Senior software engineer, data engineer, and researcher based in Aden, Yemen."
+  intro: "Professional IT engineer, senior software and data engineer, researcher, and lecturer based in Aden, Yemen."
   sections:
     - title: "Background"
       paragraphs:
-        - "I hold an MSc in Computer Science with a focus on big data and build software that connects strong engineering principles with real-world data challenges."
+        - "I hold an MSc in Computer Science with a Big Data Concentration from Arizona State University, graduating with a 3.83 GPA."
+        - "I earned a Bachelor’s degree in Information Technology from the University of Aden with a 4.76 / 5.00 GPA and received “The Most Superior Average Grade” across all college levels."
         - "My work is shaped by a practical approach: understand the problem, design for clarity and reliability, and deliver maintainable solutions."
     - title: "What I work on"
       paragraphs:
         - "I work across backend systems, data engineering, analytics, and applied artificial intelligence."
-        - "I am especially interested in scalable architectures, useful research, and technology that improves access to information and services."
+        - "My technical stack includes C#, ASP.NET, Java, PHP, HTML, CSS, JavaScript, React, Node.js, Express.js, Python, SQL Server, MySQL, Oracle, PostgreSQL, Bootstrap, Linux/Unix, Windows, macOS, Git, GitHub, and Heroku."
+        - "I am especially interested in scalable architectures, useful research, SAS solutions, banking systems, and technology that improves access to information and services."
+    - title: "Achievements and activities"
+      paragraphs:
+        - "I hold Quantexa certifications for Scoring Engineering and Data Engineering, AWS AI Programming with Python training, IC3 GS4, MTA 98-365 Windows Server Administration, and CCNA Routing and Switching training."
+        - "I have volunteered with the AMIDEAST Access Program, supporting cultural activities and social campaigns in Aden."
     - title: "How I approach projects"
       paragraphs:
         - "I favor measurable outcomes, simple designs, thoughtful trade-offs, and clear communication."
