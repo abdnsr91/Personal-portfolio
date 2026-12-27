@@ -691,6 +691,60 @@ body {
   margin-bottom: 0;
 }
 
+.certification-card {
+  position: relative;
+}
+
+.certification-meta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.certification-details {
+  max-width: 760px;
+  color: var(--fg-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.certification-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 14px 0;
+  list-style: none;
+}
+
+.certification-skills li {
+  margin: 0;
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--fg-soft);
+  font-size: 12px;
+}
+
+.certification-verify {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-radius: 8px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.certification-verify:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--invert-fg);
+  text-decoration: none;
+}
+
 .archive-year {
   padding: 18px;
 }

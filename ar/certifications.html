@@ -6,27 +6,16 @@ lang: ar
 ---
 <article class="about-page content-page">
   <h1 class="page-title">الشهادات</h1>
-  <p class="page-intro">المؤهلات المهنية والتدريب التقني والإنجازات المعتمدة.</p>
+  <p class="page-intro">شارات وشهادات Credly مع روابط مباشرة للتحقق.</p>
   <div class="article-content">
-    <section class="about-section">
-      <h2>مهندس تصنيف معتمد من Quantexa</h2>
-      <p><strong>أكاديمية Quantexa</strong> · 16 أبريل 2024</p>
+    {% for certification in site.certifications %}
+    <section class="about-section certification-card">
+      <h2>{{ certification.title }}</h2>
+      <p class="certification-meta"><strong>{{ certification.issuer }}</strong>{% if certification.issued %} · تاريخ الإصدار {{ certification.issued }}{% endif %}{% if certification.expires %} · تنتهي الصلاحية {{ certification.expires }}{% endif %}</p>
+      {% if certification.details %}<p>{{ certification.details }}</p>{% endif %}
+      {% if certification.skills %}<ul class="certification-skills">{% for skill in certification.skills %}<li>{{ skill }}</li>{% endfor %}</ul>{% endif %}
+      <a class="certification-verify" href="{{ certification.verification_url }}" target="_blank" rel="noopener noreferrer">التحقق عبر Credly <span aria-hidden="true">↗</span></a>
     </section>
-    <section class="about-section">
-      <h2>تصميم الحلول على AWS</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>سلسلة مختبرات أساسيات AWS</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>شارة AWS SimuLearn – تدريب مطور التطبيقات بلا خادم</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>ITP TOEFL</h2>
-      <p><strong>تقييم كفاءة اللغة الإنجليزية</strong></p>
-    </section>
+    {% endfor %}
   </div>
 </article>

@@ -5,27 +5,16 @@ permalink: /certifications/
 ---
 <article class="about-page content-page">
   <h1 class="page-title">Certifications</h1>
-  <p class="page-intro">Professional credentials, technical training, and recognized achievements.</p>
+  <p class="page-intro">Credly badges and credentials with direct verification links.</p>
   <div class="article-content">
-    <section class="about-section">
-      <h2>Quantexa Certified Scoring Engineer</h2>
-      <p><strong>Quantexa Academy</strong> · April 16, 2024</p>
+    {% for certification in site.certifications %}
+    <section class="about-section certification-card">
+      <h2>{{ certification.title }}</h2>
+      <p class="certification-meta"><strong>{{ certification.issuer }}</strong>{% if certification.issued %} · Issued {{ certification.issued }}{% endif %}{% if certification.expires %} · Expires {{ certification.expires }}{% endif %}</p>
+      {% if certification.details %}<p>{{ certification.details }}</p>{% endif %}
+      {% if certification.skills %}<ul class="certification-skills">{% for skill in certification.skills %}<li>{{ skill }}</li>{% endfor %}</ul>{% endif %}
+      <a class="certification-verify" href="{{ certification.verification_url }}" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
     </section>
-    <section class="about-section">
-      <h2>Architecting Solutions on AWS</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>AWS Fundamentals Lab Series</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>AWS SimuLearn – Serverless Developer Training Badge</h2>
-      <p><strong>Amazon Web Services</strong></p>
-    </section>
-    <section class="about-section">
-      <h2>ITP TOEFL</h2>
-      <p><strong>English proficiency assessment</strong></p>
-    </section>
+    {% endfor %}
   </div>
 </article>
