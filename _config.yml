@@ -9,7 +9,7 @@ baseurl: "/Personal-portfolio"
 repository: "abdnsr91/Personal-portfolio"
 timezone: "Asia/Aden"
 
-logo: "/images/profile.svg"
+logo: "/images/profile.jpg"
 
 template:
   license_year: 2026
@@ -31,7 +31,7 @@ author:
   education: "MSc Computer Science – Big Data"
   location: "Aden, Yemen"
   email: ""
-  avatar: "/images/profile.svg"
+  avatar: "/images/profile.jpg"
   cv: ""
   github: "https://github.com/abdnsr91"
   linkedin: ""
