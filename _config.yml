@@ -1,6 +1,6 @@
 
 locale: "en-US"
-title: "Abdullah Nasser Mohammed"
+title: "Abdullah Nasser Mohammed abd"
 description: "Senior Software Engineer, Data Engineer, and Researcher"
 
 url: "https://abdnsr91.github.io"
@@ -8,7 +8,7 @@ baseurl: "/Personal-portfolio"
 repository: "abdnsr91/Personal-portfolio"
 timezone: "Asia/Aden"
 
-logo: "/Personal-portfolio/images/profile.svg"
+logo: "/images/profile.svg"
 
 template:
   license_year: 2026
@@ -30,7 +30,7 @@ author:
   education: "MSc Computer Science – Big Data"
   location: "Aden, Yemen"
   email: ""
-  avatar: "/Personal-portfolio/images/profile.svg"
+  avatar: "/images/profile.svg"
   cv: ""
   github: "https://github.com/abdnsr91"
   linkedin: ""
