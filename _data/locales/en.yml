@@ -18,14 +18,14 @@ navigation:
   cv: "CV"
 
 about:
-  - "I'm a professional IT engineer and Computer Science graduate specializing in big data, with experience in full-stack development, object-oriented programming, and data analytics."
-  - "I am currently a Data Consultant, working with SAS products and solutions for data migration, event stream processing, and real-time decision management."
-  - "I also develop banking and enterprise systems, design on-demand reports, manage information systems, and teach laboratory and alternative lecture courses at the University of Aden."
-  - "My formal education includes an MSc in Computer Science with a Big Data Concentration from Arizona State University, with a 3.83 GPA, and a BSc in Information Technology from the University of Aden."
+  - "I am a data science professional with expertise in SAS CI and multi-platform programming."
+  - "I specialize in optimizing marketing campaigns, integrating customer data, and driving ROI through data-driven strategies."
+  - "I am passionate about using analytics and technology to solve complex business challenges."
+  - "My experience spans data engineering, software programming, teaching, internet analytics, and network training."
 
 about_page:
   title: "About me"
-  intro: "Professional IT engineer, senior software and data engineer, researcher, and lecturer based in Aden, Yemen."
+  intro: "Data science professional specializing in SAS CI and multi-platform programming, based in Yemen."
   sections:
     - title: "Background"
       paragraphs:
@@ -39,8 +39,9 @@ about_page:
         - "I am especially interested in scalable architectures, useful research, SAS solutions, banking systems, and technology that improves access to information and services."
     - title: "Achievements and activities"
       paragraphs:
-        - "I hold Quantexa certifications for Scoring Engineering and Data Engineering, AWS AI Programming with Python training, IC3 GS4, MTA 98-365 Windows Server Administration, and CCNA Routing and Switching training."
-        - "I have volunteered with the AMIDEAST Access Program, supporting cultural activities and social campaigns in Aden."
+        - "My top skills include AWS Lambda, Serverless Computing, and Amazon Web Services."
+        - "I hold certifications including Quantexa Certified Scoring Engineer, Architecting Solutions on AWS, AWS Fundamentals Lab Series, AWS SimuLearn – Serverless Developer Training Badge, and ITP TOEFL."
+        - "Languages: English and Arabic."
     - title: "How I approach projects"
       paragraphs:
         - "I favor measurable outcomes, simple designs, thoughtful trade-offs, and clear communication."

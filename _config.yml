@@ -1,8 +1,8 @@
 
 locale: "en-US"
 
-title: "Abdullah Nasser Mohammed Abdullah"
-description: "Senior Software Engineer | Data Engineer | Computer Science Researcher"
+title: "Abdullah Nasser Mohammed"
+description: "Data Science Professional | SAS CI | Multi-platform Programming"
 
 url: "https://abdnsr91.github.io"
 baseurl: "/Personal-portfolio"
@@ -26,11 +26,12 @@ discussions:
   category_id: ""
 
 author:
-  name: "Abdullah Nasser Mohammed Abdullah"
-  role: "Senior Software Engineer & Data Engineer"
-  education: "MSc Computer Science – Big Data"
-  location: "Aden, Yemen"
-  email: "anmohamm@asu.edu"
+  name: "Abdullah Nasser Mohammed"
+  role: "Data Science Professional"
+  education: "MEng Computer Science – Big Data"
+  location: "Yemen"
+  email: "aaalmisry@gmail.com"
+  phone: "+967 701 018 717"
   avatar: "/images/profile.jpg"
   cv: "/documents/Abdullah-Mohammed-CV.pdf"
   github: "https://github.com/abdnsr91"
