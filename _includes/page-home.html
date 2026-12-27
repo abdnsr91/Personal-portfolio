@@ -5,10 +5,20 @@
 {% assign lang_entries = projects_only | concat: articles_only | where: 'lang', current_lang %}
 <div class="profile">
   {% if site.author.avatar and site.author.avatar != '' %}<img class="profile-photo" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }} {{ t.accessibility.profile_photo_suffix }}">{% endif %}
-  <div>
+  <div class="profile-content">
+    <p class="profile-kicker">{{ t.home.about_title }}</p>
     {% if site.author.name and site.author.name != '' %}<h1>{{ site.author.name }}</h1>{% endif %}
-    {% if site.author.role != '' or site.author.education != '' or site.author.location != '' %}<p>{% if site.author.role and site.author.role != '' %}<b>{{ site.author.role }}.</b>{% endif %} {% if site.author.education and site.author.education != '' %}<b>{{ site.author.education }}.</b>{% endif %} {% if site.author.location and site.author.location != '' %}<b>{{ site.author.location }}.</b>{% endif %}</p>{% endif %}
-    {% if site.author.email and site.author.email != '' %}<p class="small"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>{% endif %}
+    {% if site.author.role != '' or site.author.education != '' or site.author.location != '' %}
+    <div class="profile-meta">
+      {% if site.author.role and site.author.role != '' %}<span>{{ site.author.role }}</span>{% endif %}
+      {% if site.author.education and site.author.education != '' %}<span>{{ site.author.education }}</span>{% endif %}
+      {% if site.author.location and site.author.location != '' %}<span>{{ site.author.location }}</span>{% endif %}
+    </div>
+    {% endif %}
+    <div class="profile-actions">
+      {% if site.author.email and site.author.email != '' %}<a class="profile-primary" href="mailto:{{ site.author.email }}">{{ t.navigation.contact }}</a>{% endif %}
+      {% if site.author.cv and site.author.cv != '' %}<a class="profile-secondary" href="{{ site.author.cv | relative_url }}">{{ t.navigation.cv }}</a>{% endif %}
+    </div>
   </div>
 </div>
 
